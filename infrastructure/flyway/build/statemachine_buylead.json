@@ -1,0 +1,543 @@
+{
+  "states": {
+    "closed": {
+      "final": true,
+      "description": "Buy lead is closed"
+    },
+    "priced": {
+      "description": "Vehicle is priced"
+    },
+    "created": {
+      "initial": true,
+      "description": "Vehicle created"
+    },
+    "assigned": {
+      "description": "Buy lead is assigned to buyer employee"
+    },
+    "reviewed": {
+      "description": "Vehicle is reviewed"
+    },
+    "assigning": {
+      "description": "Operator is assigning buy lead"
+    },
+    "in_partner": {
+      "description": "Vehicle is in partner review"
+    },
+    "contract_reversed": {
+      "enter": [
+        "/vehicles/buy-lead/action/return"
+      ],
+      "final": true,
+      "description": "Contract reversed"
+    },
+    "price_not_accepted": {
+      "final": true,
+      "description": "Price not accepted"
+    },
+    "in_technical_review": {
+      "description": "Vehicle is in technical review"
+    },
+    "indicatively_priced": {
+      "description": "Vehicle is indicatively priced"
+    },
+    "preliminary_checked": {
+      "user_roles": [
+        "buyer_junior",
+        "buyer"
+      ],
+      "description": "Vehicle is preliminary checked"
+    },
+    "vehicle_ip_declined": {
+      "final": true,
+      "description": "Vehicle indicative price declined"
+    },
+    "vehicle_not_accepted": {
+      "final": true,
+      "description": "Vehicle not accepted"
+    },
+    "waiting_for_contract": {
+      "description": "Waiting for contract"
+    },
+    "contract_not_accepted": {
+      "final": true,
+      "description": "Contract not accepted"
+    },
+    "vehicle_fp_not_accepted": {
+      "final": true,
+      "description": "Vehicle final price not accepted"
+    },
+    "waiting_deposit_release": {
+      "enter": [
+        "/vehicles/buy-lead/action/acceptance"
+      ],
+      "description": "Waiting deposit release"
+    },
+    "waiting_for_entry_review": {
+      "description": "Waiting for entry review"
+    },
+    "waiting_for_vehicle_approval": {
+      "description": "Waiting for manager to approve vehicle"
+    },
+    "indicatively_priced_not_accepted": {
+      "final": true,
+      "description": "Indicative price not accepted"
+    },
+    "waiting_for_final_price_approval": {
+      "description": "Waiting for final price approval"
+    },
+    "waiting_for_conditions_fulfillment": {
+      "enter": [
+        "/vehicles/buy-lead/action/create-vehicle-instance"
+      ],
+      "description": "Waiting for conditions fulfillment"
+    },
+    "waiting_for_indicative_price_approval": {
+      "user_roles": [
+        "buyer"
+      ],
+      "description": "Waiting for manager to approve indicative price"
+    }
+  },
+  "transitions": {
+    "price": {
+      "transitions": [
+        {
+          "cond": [
+            "/vehicles/buy-lead/validation/ip-price"
+          ],
+          "to_state": "indicatively_priced",
+          "from_state": "preliminary_checked"
+        },
+        {
+          "unless": [
+            "/vehicles/buy-lead/validation/ip-price"
+          ],
+          "to_state": "waiting_for_indicative_price_approval",
+          "from_state": "preliminary_checked",
+          "user_roles": [
+            "buyer_junior"
+          ]
+        }
+      ]
+    },
+    "assign": {
+      "user_roles": [
+        "assistant"
+      ],
+      "transitions": [
+        {
+          "cond": [
+            "/vehicles/buy-lead/validation/assign"
+          ],
+          "to_state": "assigned",
+          "from_state": "assigning"
+        }
+      ]
+    },
+    "closed": {
+      "transitions": [
+        {
+          "to_state": "indicatively_priced_not_accepted",
+          "from_state": "indicatively_priced",
+          "user_roles": [
+            "assistant"
+          ]
+        },
+        {
+          "to_state": "price_not_accepted",
+          "from_state": "priced",
+          "user_roles": [
+            "assistant"
+          ]
+        },
+        {
+          "to_state": "contract_not_accepted",
+          "from_state": "waiting_for_contract",
+          "user_roles": [
+            "assistant"
+          ]
+        }
+      ]
+    },
+    "signed": {
+      "transitions": [
+        {
+          "to_state": "waiting_for_conditions_fulfillment",
+          "from_state": "waiting_for_contract",
+          "user_roles": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    "approve": {
+      "transitions": [
+        {
+          "to_state": "preliminary_checked",
+          "from_state": "waiting_for_vehicle_approval",
+          "user_roles": [
+            "buyer",
+            "manager"
+          ]
+        },
+        {
+          "to_state": "indicatively_priced",
+          "from_state": "waiting_for_indicative_price_approval",
+          "user_roles": [
+            "buyer"
+          ]
+        },
+        {
+          "to_state": "priced",
+          "from_state": "waiting_for_final_price_approval",
+          "user_roles": [
+            "manager"
+          ]
+        },
+        {
+          "to_state": "waiting_for_contract",
+          "from_state": "priced",
+          "user_roles": [
+            "assistant",
+            "buyer_junior",
+            "buyer",
+            "manager"
+          ]
+        }
+      ]
+    },
+    "checked": {
+      "user_roles": [
+        "buyer_junior",
+        "buyer"
+      ],
+      "transitions": [
+        {
+          "cond": [
+            "/vehicles/buy-lead/validation/checked"
+          ],
+          "to_state": "preliminary_checked",
+          "from_state": "assigned"
+        },
+        {
+          "unless": [
+            "/vehicles/buy-lead/validation/checked"
+          ],
+          "to_state": "waiting_for_vehicle_approval",
+          "from_state": "assigned"
+        }
+      ]
+    },
+    "decline": {
+      "transitions": [
+        {
+          "to_state": "vehicle_not_accepted",
+          "from_state": "assigned",
+          "user_roles": [
+            "buyer_junior",
+            "buyer"
+          ]
+        },
+        {
+          "to_state": "vehicle_not_accepted",
+          "from_state": "waiting_for_vehicle_approval",
+          "user_roles": [
+            "buyer",
+            "manager"
+          ]
+        },
+        {
+          "to_state": "vehicle_ip_declined",
+          "from_state": "waiting_for_indicative_price_approval",
+          "user_roles": [
+            "buyer"
+          ]
+        },
+        {
+          "to_state": "vehicle_fp_not_accepted",
+          "from_state": "waiting_for_final_price_approval",
+          "user_roles": [
+            "manager"
+          ]
+        },
+        {
+          "to_state": "vehicle_fp_not_accepted",
+          "from_state": "reviewed",
+          "user_roles": [
+            "buyer_junior",
+            "buyer",
+            "manager"
+          ]
+        },
+        {
+          "to_state": "price_not_accepted",
+          "from_state": "priced",
+          "user_roles": [
+            "client"
+          ]
+        },
+        {
+          "to_state": "contract_not_accepted",
+          "from_state": "waiting_for_contract",
+          "user_roles": [
+            "client"
+          ]
+        }
+      ]
+    },
+    "pricing": {
+      "transitions": [
+        {
+          "cond": [
+            "/vehicles/buy-lead/validation/pricing"
+          ],
+          "to_state": "priced",
+          "from_state": "reviewed"
+        },
+        {
+          "unless": [
+            "/vehicles/buy-lead/validation/pricing"
+          ],
+          "to_state": "waiting_for_final_price_approval",
+          "from_state": "reviewed"
+        }
+      ]
+    },
+    "reviewed": {
+      "transitions": [
+        {
+          "to_state": "in_technical_review",
+          "from_state": "in_partner"
+        },
+        {
+          "to_state": "reviewed",
+          "from_state": "in_technical_review"
+        },
+        {
+          "to_state": "reviewed",
+          "from_state": "waiting_for_entry_review"
+        }
+      ]
+    },
+    "fulfilled": {
+      "transitions": [
+        {
+          "to_state": "waiting_deposit_release",
+          "from_state": "waiting_for_conditions_fulfillment",
+          "user_roles": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    "disapprove": {
+      "transitions": [
+        {
+          "to_state": "preliminary_checked",
+          "from_state": "waiting_for_indicative_price_approval",
+          "user_roles": [
+            "buyer"
+          ]
+        },
+        {
+          "to_state": "indicatively_priced_not_accepted",
+          "from_state": "indicatively_priced",
+          "user_roles": [
+            "client"
+          ]
+        },
+        {
+          "to_state": "reviewed",
+          "from_state": "waiting_for_final_price_approval",
+          "user_roles": [
+            "manager"
+          ]
+        },
+        {
+          "to_state": "reviewed",
+          "from_state": "priced",
+          "user_roles": [
+            "client"
+          ]
+        }
+      ]
+    },
+    "not_signed": {
+      "transitions": [
+        {
+          "to_state": "contract_reversed",
+          "from_state": "waiting_for_conditions_fulfillment"
+        }
+      ]
+    },
+    "auto_assign": {
+      "trigger": {
+        "duration": 10
+      },
+      "transitions": [
+        {
+          "cond": [
+            "/vehicles/buy-lead/validation/assign"
+          ],
+          "to_state": "assigned",
+          "from_state": "created",
+          "description": "Auto assign buy lead to buyer - employee"
+        },
+        {
+          "unless": [
+            "/vehicles/buy-lead/validation/assign"
+          ],
+          "to_state": "assigning",
+          "from_state": "created",
+          "description": "Assign buy lead to buyer - employee - not found"
+        }
+      ]
+    },
+    "no_response": {
+      "trigger": {
+        "duration": 28800
+      },
+      "transitions": [
+        {
+          "to_state": "assigning",
+          "from_state": "assigned"
+        }
+      ]
+    },
+    "partner_review": {
+      "transitions": [
+        {
+          "to_state": "in_partner",
+          "from_state": "in_technical_review"
+        }
+      ]
+    },
+    "finished_failed": {
+      "transitions": [
+        {
+          "to_state": "closed",
+          "from_state": "waiting_deposit_release",
+          "user_roles": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    "finished_success": {
+      "transitions": [
+        {
+          "to_state": "closed",
+          "from_state": "waiting_deposit_release",
+          "user_roles": [
+            "finance"
+          ]
+        }
+      ]
+    },
+    "technical_review": {
+      "transitions": [
+        {
+          "to_state": "in_technical_review",
+          "from_state": "waiting_for_entry_review"
+        }
+      ]
+    },
+    "replan_entry_review": {
+      "user_roles": [
+        "assistant",
+        "client",
+        "buyer_junior",
+        "buyer"
+      ],
+      "transitions": [
+        {
+          "to_state": "waiting_for_entry_review",
+          "from_state": "waiting_for_entry_review"
+        }
+      ]
+    },
+    "planned_entry_review": {
+      "user_roles": [
+        "assistant",
+        "client",
+        "buyer_junior",
+        "buyer"
+      ],
+      "transitions": [
+        {
+          "to_state": "waiting_for_entry_review",
+          "from_state": "indicatively_priced"
+        }
+      ]
+    },
+    "no_reaction_by_client_after_period_of_time": {
+      "trigger": {
+        "duration": 3600
+      },
+      "transitions": [
+        {
+          "to_state": "indicatively_priced",
+          "from_state": "indicatively_priced"
+        }
+      ]
+    },
+    "no_reaction_by_call_centre_after_period_of_time": {
+      "trigger": {
+        "duration": 3600
+      },
+      "transitions": [
+        {
+          "to_state": "assigning",
+          "from_state": "assigning",
+          "user_roles": [
+            "assistant"
+          ]
+        }
+      ]
+    },
+    "final_price_no_reaction_by_client_after_period_of_time": {
+      "trigger": {
+        "duration": 3600
+      },
+      "transitions": [
+        {
+          "to_state": "priced",
+          "from_state": "priced"
+        }
+      ]
+    },
+    "waiting_for_contract_no_reaction_by_client_after_period_of_time": {
+      "trigger": {
+        "duration": 3600
+      },
+      "transitions": [
+        {
+          "to_state": "waiting_for_contract",
+          "from_state": "waiting_for_contract"
+        }
+      ]
+    },
+    "waiting_deposit_release_no_reaction_by_client_after_period_of_time": {
+      "trigger": {
+        "duration": 3600
+      },
+      "transitions": [
+        {
+          "to_state": "waiting_deposit_release",
+          "from_state": "waiting_deposit_release"
+        }
+      ]
+    },
+    "waiting_for_conditions_fulfillment_no_reaction_by_client_after_period_of_time": {
+      "trigger": {
+        "duration": 3600
+      },
+      "transitions": [
+        {
+          "to_state": "waiting_for_conditions_fulfillment",
+          "from_state": "waiting_for_conditions_fulfillment"
+        }
+      ]
+    }
+  }
+}

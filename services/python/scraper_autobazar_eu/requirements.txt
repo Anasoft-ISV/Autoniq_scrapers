@@ -1,0 +1,5 @@
+requests
+PyJwt
+psycopg2-binary
+python-dotenv
+prometheus_client

@@ -1,0 +1,15 @@
+{
+  "states": {
+    "created": { "initial": true, "description": "Vehicle instance created" },
+    "in_stock": { "description": "Vehicle in stock" },
+    "returned": { "final": true, "description": "Vehicle returned to client" }
+  },
+  "transitions": {
+    "return": {
+      "transitions": [{ "to_state": "returned", "from_state": "created" }]
+    },
+    "acceptance": {
+      "transitions": [{ "to_state": "in_stock", "from_state": "created" }]
+    }
+  }
+}

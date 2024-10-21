@@ -1,0 +1,44 @@
+{
+  "states": {
+    "created": {
+      "initial": true,
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "description": "The task was created and prelimnary assigned to all members of the specific role to which the task is assigned"
+    },
+    "assigned": {
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "description": "The task is assigned to employee - one of the employees preliminary assigned to the task"
+    },
+    "canceled": {
+      "final": true,
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "description": "The task was canceled"
+    },
+    "completed": {
+      "final": true,
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "description": "The task was successfully completed"
+    }
+  },
+  "transitions": {
+    "done": {
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "transitions": [{ "to_state": "completed", "from_state": "assigned" }]
+    },
+    "assign": {
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "transitions": [
+        {
+          "to_state": "assigned",
+          "from_state": "created",
+          "user_roles": ["admin, buyer, assistant, manager"]
+        },
+        { "to_state": "assigned", "from_state": "created" }
+      ]
+    },
+    "cancel": {
+      "user_roles": ["admin, buyer, assistant, manager"],
+      "transitions": [{ "to_state": "canceled", "from_state": "assigned" }]
+    }
+  }
+}

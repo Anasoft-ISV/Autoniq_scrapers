@@ -1,0 +1,1715 @@
+{
+    "states": {
+      "closed": {
+        "notifications": []
+      },
+      "priced": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "1d2dac8b-1f8c-45eb-b0ef-66314958b5d5",
+            "subject": "2c959c73-fc29-44d2-bb70-658da6844a95",
+            "from_state": [
+              "reviewed",
+              "waiting_for_final_price_approval"
+            ],
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "03f046c8-9ca7-4b0f-8cee-0a0ad0fc679e",
+            "subject": "82f600ff-4b9e-4fb6-a68e-e6d86f7c0043",
+            "from_state": [
+              "reviewed",
+              "waiting_for_final_price_approval"
+            ],
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "55b6bf48-49d7-4ed4-8656-3b083b5d446c",
+            "subject": "3c613446-0224-452a-af0e-35833ede8539",
+            "from_state": [
+              "reviewed",
+              "waiting_for_final_price_approval"
+            ],
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "0ba7fca5-290c-4eb3-a3a1-a1fb49fc790b",
+            "subject": "a370485f-fe0a-4f57-9b03-9d528d92119d",
+            "from_state": [
+              "reviewed",
+              "waiting_for_final_price_approval"
+            ],
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "bbc84102-bc85-4687-a04f-7ddf1d62616d",
+            "subject": "46141016-9b19-481c-bc70-936b6faa4f4f",
+            "from_state": "priced",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "dd8cae94-472a-47f7-b262-f4746dcaa91e",
+            "subject": "bc30feef-2373-4c64-b639-1f0dca49f0e2",
+            "from_state": "priced",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "0ba7fca5-290c-4eb3-a3a1-a1fb49fc790b",
+            "title": "a370485f-fe0a-4f57-9b03-9d528d92119d",
+            "from_state": [
+              "reviewed",
+              "waiting_for_final_price_approval"
+            ],
+            "duration": 28800
+          }
+        ]
+      },
+      "created": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "c71ebc5c-4ee0-4fce-b2b4-befe975e0025",
+            "subject": "f88e0231-870d-4a30-b2d9-eaed8727757f",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "66719863-0731-43c2-a732-5190776dc2fe",
+            "subject": "8c236f0c-327f-4a36-a9a2-9b1b18b1c770",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "assigned": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "aaf0a0b1-c0c9-4378-8780-d1d313209134",
+            "subject": "1f21f94b-060d-4a7e-b67d-65b928936b61",
+            "from_state": "created",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "45dd6a02-b3c1-44a9-b168-867220412b7a",
+            "subject": "c56cf03a-67cc-42d3-bed9-13351670dfaf",
+            "from_state": "created",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "7f5cf2f5-5808-4483-a063-720e9b1db30d",
+            "subject": "033bd8c9-7545-49b8-b8f1-45b7e06b7326",
+            "from_state": "created",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "3fc16a25-14ae-4cac-a027-93a478d87d9e",
+            "subject": "033bd8c9-7545-49b8-b8f1-45b7e06b7326",
+            "from_state": "created",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "258463d3-92be-4d9c-b8b3-a90e7c67241b",
+            "subject": "1db9e103-dc9b-466f-af53-a518f59b433b",
+            "from_state": "assigning",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "258463d3-92be-4d9c-b8b3-a90e7c67241b",
+            "subject": "1b689957-5649-4456-b3ed-c980f16cad8f",
+            "from_state": "assigning",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "7f5cf2f5-5808-4483-a063-720e9b1db30d",
+            "subject": "c5e0b4e2-13f5-4c61-b72b-8c2febb1484c",
+            "from_state": "assigning",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "3fc16a25-14ae-4cac-a027-93a478d87d9e",
+            "subject": "033bd8c9-7545-49b8-b8f1-45b7e06b7326",
+            "from_state": "assigning",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "3fc16a25-14ae-4cac-a027-93a478d87d9e",
+            "title": "033bd8c9-7545-49b8-b8f1-45b7e06b7326",
+            "from_state": "created",
+            "duration": 28800
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "3fc16a25-14ae-4cac-a027-93a478d87d9e",
+            "title": "033bd8c9-7545-49b8-b8f1-45b7e06b7326",
+            "from_state": "assigning",
+            "duration": 28800
+          }
+        ]
+      },
+      "reviewed": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "ea8bc21f-ba6f-4063-93d9-88d5d388e882",
+            "subject": "ae3f4414-1122-4c05-bac7-e047a5ca735f",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "5fc5b7a7-2aa2-4680-a30e-1ffbefeff959",
+            "subject": "e7f136b6-bcc4-4057-9c78-59d71ffb5610",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "a031775b-4f88-40de-84e3-15674690ab60",
+            "subject": "98562810-1aa3-4d07-ac1f-bc6ac0860c6f",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "082c058f-6c32-41e0-b2fc-95308fb068ba",
+            "subject": "46b31704-a6bf-49ea-a908-f7629ff96d7c",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "f5344554-062f-4d83-a20c-511a00d3d6f6",
+            "subject": "63f22433-22e5-41af-b61d-b9cb599d7345",
+            "from_state": "in_technical_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "e0c9e10d-c306-491c-8a90-8df2f770e6a7",
+            "subject": "b5cbe74d-3b97-4e5d-b8ae-e0519ddefad1",
+            "from_state": "in_technical_review",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "e9cee3a8-c05c-408b-93c6-bc5e9f83cb80",
+            "subject": "684367d2-0bcf-4e11-93f0-367795240aa6",
+            "from_state": "in_technical_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "0e01bf69-7853-4191-a27f-40fbc486e2d4",
+            "subject": "639f277c-7456-418e-b599-df5d94d20eee",
+            "from_state": "in_technical_review",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "e0c9e10d-c306-491c-8a90-8df2f770e6a7",
+            "title": "b5cbe74d-3b97-4e5d-b8ae-e0519ddefad1",
+            "from_state": "in_technical_review",
+            "duration": 28800
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "5fc5b7a7-2aa2-4680-a30e-1ffbefeff959",
+            "title": "e7f136b6-bcc4-4057-9c78-59d71ffb5610",
+            "from_state": "waiting_for_final_price_approval",
+            "duration": 3600
+          }
+        ]
+      },
+      "assigning": {
+        "notifications": [
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "8d9d8e39-94e9-49fd-9797-be74f238c315",
+            "subject": "6c149cab-3eaa-49cc-a927-45e646e644d6",
+            "from_state": "created",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "4906a41f-c01d-4b0c-b838-2ac8ceaf40b1",
+            "subject": "33b6dc01-1435-42f5-9194-52c0e5c626fa",
+            "from_state": "created",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "3f63e6b3-3a97-4303-9f41-2bf84bc41bcf",
+            "subject": "d4d4731d-171e-4644-a200-d42008bb77b2",
+            "from_state": "assigning",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "728326c9-b17b-4cee-b0ac-fd503c28ea78",
+            "subject": "aca7e7ae-b59a-457c-a6f5-36dd2f1cc027",
+            "from_state": "assigning",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "f9423510-8cec-4672-8146-18acad47058a",
+            "subject": "7b1e6cf0-4c8d-4bf5-91c1-add321b0b3cc",
+            "from_state": "assigned",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "187cdb20-b3a4-4950-822b-c7a52462e47a",
+            "subject": "cb9d99d1-a1c7-4ce2-a768-649cae0c5ff7",
+            "from_state": "assigned",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "from_state": [
+              "created"
+            ],
+            "title": "4906a41f-c01d-4b0c-b838-2ac8ceaf40b1",
+            "description": "33b6dc01-1435-42f5-9194-52c0e5c626fa",
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "duration": 14400
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "description": "187cdb20-b3a4-4950-822b-c7a52462e47a",
+            "title": "cb9d99d1-a1c7-4ce2-a768-649cae0c5ff7",
+            "from_state": "assigned",
+            "duration": 14400
+          }
+        ]
+      },
+      "in_partner": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "7fd6859e-076a-475b-a9b3-d6a6f832cbf6",
+            "subject": "a72227bd-3c5e-4582-a186-7aaea0369b55",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "30040178-27b6-4d40-8c16-5f646093970b",
+            "subject": "8dba1b52-e82b-4723-8a62-72421126077c",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "3cd2718d-b0fb-44ed-9d0f-08a07d3e9bd6",
+            "subject": "d9b677ed-bbc8-4a65-915b-3d1e9c0762ad",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "a4515dc4-2451-4979-9eba-5554408645a5",
+            "subject": "55994317-ccc0-4a87-9d67-c58c744a0e07",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "body": "c0465b4a-262d-47bc-a2cb-345e2ac2958f",
+            "subject": "83950044-0900-401c-81fb-a8fe356291e0",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "body": "c191ace4-caf3-466e-8807-66ebc099c99b",
+            "subject": "2922b4ec-336c-48ad-8ba9-c612e9cecb0e",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "description": "c191ace4-caf3-466e-8807-66ebc099c99b",
+            "title": "2922b4ec-336c-48ad-8ba9-c612e9cecb0e",
+            "duration": 28800
+          }
+        ]
+      },
+      "contract_reversed": {
+        "notifications": []
+      },
+      "price_not_accepted": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "df0eded5-d5a3-408e-b32c-261df95fa2b8",
+            "subject": "5125e2d3-02ab-4c69-8ff9-e31f07c46008",
+            "from_transition": "decline",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "430122eb-0a86-4545-94db-e69ba7eebe16",
+            "subject": "28ddcd7b-8f8f-4e1a-b6f6-77e91e88a2ec",
+            "from_transition": "decline",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "e030bd6a-54da-4edd-aff3-068aaf20d632",
+            "subject": "ddec161a-c6df-4bf7-bb58-56e987aaaa0b",
+            "from_transition": "decline",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "de6acd8d-ca64-4658-9e5d-a4238a3f95b5",
+            "subject": "8510502d-d713-443a-8165-733f8d9df9d0",
+            "from_transition": "decline",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "3dccbbde-4d7a-4b37-8fc9-311fb85cb7a0",
+            "subject": "11e7e1a6-9b0e-4e07-bda1-4e5c8c6115b4",
+            "from_transition": "closed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "1b7b7035-c06a-44fe-b8de-e941437136dd",
+            "subject": "675ce699-84a6-44f9-9e08-51f8bdc92671",
+            "from_transition": "closed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "0a55e8cf-8c37-4397-8b19-499878b1652d",
+            "subject": "7e3185eb-09c9-449c-946a-a90c2aa83074",
+            "from_transition": "closed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "d62e8c88-a4e4-44f6-b4d4-3afbb14c5384",
+            "subject": "7003aaed-a197-41dd-97e2-4c3ac6f59337",
+            "from_transition": "closed",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "in_technical_review": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "b80f2681-7d5c-4571-8a81-58529d912717",
+            "subject": "016402df-60e0-47f8-9a99-6aed974756ec",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "07c57a61-50da-4391-99aa-141158472fe8",
+            "subject": "4094693d-7228-4d4e-95eb-a6d746a71ded",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "b80f2681-7d5c-4571-8a81-58529d912717",
+            "subject": "235c88cb-93db-4f80-bd6f-fa38db4ec891",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "0f472ee8-7777-4881-99b2-b07386446424",
+            "subject": "21b4967d-5e99-4bb6-995d-748a865cbf1e",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "body": "c0465b4a-262d-47bc-a2cb-345e2ac2958f",
+            "subject": "83950044-0900-401c-81fb-a8fe356291e0",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "body": "bcdc6e2f-7293-4f14-b23e-43c4312fc171",
+            "subject": "115182e4-9b97-4d9d-a67a-dcbbc929b575",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "ca048833-39e5-4b9c-b9db-c108a114f482",
+            "subject": "13dbab40-3116-45c8-90d8-a86424c19c2d",
+            "from_state": "in_partner",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "768a8e26-f163-4cc1-b509-032cee3777b1",
+            "subject": "4f57a8d3-25f3-437e-97de-bc6f8241e36e",
+            "from_state": "in_partner",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "d314d860-69da-4090-8d7b-1d4b0fba3464",
+            "subject": "b0171ee6-5b0f-4378-8463-56d24264f30b",
+            "from_state": "in_partner",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "body": "208bb31a-9fff-47c3-bb7b-d8a6f4c815fe",
+            "subject": "2d594edb-65f9-46bb-9497-f83cbd66835f",
+            "from_state": "in_partner",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "body": "eeb3cca2-9c13-4337-bad6-c6829207fbd2",
+            "subject": "e0c4f111-9ad5-4ef6-8bc8-5f05b9254c69",
+            "from_state": "in_partner",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "partner"
+              ]
+            },
+            "body": "0cb0b907-2103-49b1-8a94-c66ac77ca62c",
+            "subject": "c733c219-090f-49f9-9fce-e9eb0b6e6c4f",
+            "from_state": "in_partner",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "description": "0f472ee8-7777-4881-99b2-b07386446424",
+            "title": "21b4967d-5e99-4bb6-995d-748a865cbf1e",
+            "from_state": "waiting_for_entry_review",
+            "duration": 28800
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "technician"
+              ]
+            },
+            "description": "208bb31a-9fff-47c3-bb7b-d8a6f4c815fe",
+            "title": "2d594edb-65f9-46bb-9497-f83cbd66835f",
+            "from_state": "in_partner",
+            "duration": 28800
+          }
+        ]
+      },
+      "indicatively_priced": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "9a3cf178-1f9e-49e3-8c5e-a74f130b0ec4",
+            "subject": "80a9e36f-06d3-4c13-ae29-add83678f055",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "e100d586-6e3d-42e9-96a1-767681f14c08",
+            "subject": "7bafcfa2-f1c6-4765-a186-9ee40f9f0351",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "f309c1f3-33de-4dad-9ebb-63e8453c4c6f",
+            "subject": "aca0828c-0416-4e89-8095-8712d2932aae",
+            "from_state": "preliminary_checked",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "acf95a33-7ed5-42f8-9a87-e4845bd2fa33",
+            "subject": "1ae293ef-3961-48d8-a658-dbbea0715aa6",
+            "from_state": "preliminary_checked",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "546c8028-4ea6-433f-8759-ff8bd3629df8",
+            "subject": "fa411183-20a8-429f-b56a-6d46b546b612",
+            "from_state": "preliminary_checked",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "a6f73c14-8087-4e8a-9dd7-48d274735987",
+            "subject": "cc258cb4-4634-4d73-9a7d-0a2d4fdbf0d7",
+            "from_state": "preliminary_checked",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "a5397ce1-67cb-4b05-a518-05b03f729c10",
+            "subject": "da7ee488-e9fc-4973-a4dd-816aebc67a5b",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "8788e92a-520b-4181-b92b-66e83588936a",
+            "subject": "72be1883-043a-4aa2-aa7b-249ee3e470fa",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "buyer"
+              ]
+            },
+            "body": "15e438f1-62e4-4382-b191-3e5664a21ca7",
+            "subject": "85db92f1-0014-4ffa-8dff-e9d482b0e114",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "buyer"
+              ]
+            },
+            "body": "aaaf487d-fdb7-4e07-96f7-7733464cae20",
+            "subject": "eaae1e9c-4819-49fe-bc5e-159ca8d30fc6",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "ebb1e328-aee5-4218-ac2f-7daf8d069c2a",
+            "subject": "a1f675c6-4c75-4c1a-ac35-7ee67792f091",
+            "from_state": "indicatively_priced",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "52a499ce-8b46-4775-8dbc-134ccc6453cb",
+            "subject": "6ec2847b-aaad-4578-82cd-9f7d4b707f28",
+            "from_state": "indicatively_priced",
+            "notification_type": "EMAIL"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "15e438f1-62e4-4382-b191-3e5664a21ca7",
+            "title": "85db92f1-0014-4ffa-8dff-e9d482b0e114",
+            "from_state": "waiting_for_indicative_price_approval",
+            "duration": 28800
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "description": "ebb1e328-aee5-4218-ac2f-7daf8d069c2a",
+            "title": "a1f675c6-4c75-4c1a-ac35-7ee67792f091",
+            "from_state": "preliminary_checked",
+            "duration": 172800
+          }
+        ]
+      },
+      "preliminary_checked": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "c9aae810-83cc-4f8e-ad95-c6d144a87d1b",
+            "subject": "8e77900c-a7e6-4f7d-aada-9acc640d2295",
+            "from_state": "waiting_for_vehicle_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "fb1b88e3-ebda-48c8-8b10-dd4e8633f141",
+            "subject": "94c09f09-d58d-4f00-acf0-f2b4a16f6e63",
+            "from_state": "waiting_for_vehicle_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "b2d7a7f1-2d6c-4725-b0c0-4bf0438b273e",
+            "subject": "786c8e13-fd7c-4ff9-900c-13883d3aac63",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "612580c3-4775-423d-bd1b-0936c410b8c8",
+            "subject": "2ed5bd94-67c4-488e-a51a-b4212b36f314",
+            "from_state": "waiting_for_indicative_price_approval",
+            "notification_type": "EMAIL"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "fb1b88e3-ebda-48c8-8b10-dd4e8633f141",
+            "title": "94c09f09-d58d-4f00-acf0-f2b4a16f6e63",
+            "from_state": "waiting_for_vehicle_approval",
+            "duration": 28000
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "b2d7a7f1-2d6c-4725-b0c0-4bf0438b273e",
+            "title": "786c8e13-fd7c-4ff9-900c-13883d3aac63",
+            "from_state": "waiting_for_indicative_price_approval",
+            "duration": 28800
+          }
+        ]
+      },
+      "vehicle_not_accepted": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "674f8775-1547-4752-ae04-dc12f268b46a",
+            "subject": "50f4c628-960e-451a-b00d-faed7daa2d62",
+            "from_state": "waiting_for_vehicle_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "6f27ccf2-df87-4b79-9684-d72340a8ab2b",
+            "subject": "1a91ba80-4c62-4562-bd05-14c4ebd3fe2e",
+            "from_state": "waiting_for_vehicle_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ],
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "11ad4b35-c98e-4e31-981c-a54e5bd3e936",
+            "subject": "da2d8be9-eb13-4231-9e5b-92ff5ac8f0ab",
+            "from_state": "waiting_for_vehicle_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ],
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "125c8218-b68b-4497-8ce0-0335ba95c704",
+            "subject": "0e881389-8201-4603-8cbf-a3cda5c52fe7",
+            "from_state": "waiting_for_vehicle_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "b91eef6d-0329-4731-b1c5-d7834ad9a665",
+            "subject": "371388a1-b185-4378-9ffe-bdd7f6655b25",
+            "from_state": "assigned",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "3801fbab-15d1-41da-af24-a7a8f297668e",
+            "subject": "6088f113-a1b1-436b-8a1c-18bc0e656e1b",
+            "from_state": "assigned",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "a3fd2b12-4991-4b5a-bb86-0a4077e7c600",
+            "subject": "76c7ab03-2640-4687-826b-6264cb4775a6",
+            "from_state": "assigned",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "251ebf1e-1040-404d-bdbd-322c551ec1cf",
+            "subject": "fdb85cf8-640c-4551-8200-7bbdb679c6ba",
+            "from_state": "assigned",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "waiting_for_contract": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "acf3558f-4b10-45b5-aba6-871bb602281e",
+            "subject": "755c6a4a-63f6-426d-9e08-c61c899ac02b",
+            "from_state": "priced",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "01ec5d70-0bf0-4d38-8cfa-327916411221",
+            "subject": "3abbc752-f7e6-4f63-bc06-a90041faa042",
+            "from_state": "priced",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "e6b1f0d6-be38-4fbc-a427-4580468ed79b",
+            "subject": "d5e9d140-4652-4f49-94ed-33489678d28b",
+            "from_state": "priced",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "a6684419-a5b7-41cf-b0c6-8c535ef2ec06",
+            "subject": "32f5ba4f-577e-4035-a2a4-b870f2ca7374",
+            "from_state": "priced",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "747a32fd-0792-45ee-81a6-0ac651c55ef6",
+            "subject": "38840618-fcc6-427a-a6c6-26db1ec98adb",
+            "from_state": "waiting_for_contract",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "98316141-4aa9-45b9-a63f-e62b926049fc",
+            "subject": "07c7f297-4a1e-4dbb-8557-1c86e4d97263",
+            "from_state": "waiting_for_contract",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "contract_not_accepted": {
+        "notifications": []
+      },
+      "vehicle_fp_not_accepted": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "1d1a68f0-e68f-4252-a3c0-e1c1b372ead3",
+            "subject": "d6bf7cb8-5d89-48d6-8d95-fe3ba8a981e5",
+            "from_state": "reviewed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "bf597fb1-0c2e-4a20-a620-6ea08f1ed2e7",
+            "subject": "d859979c-f6c0-4be2-8a81-708ad74ee83f",
+            "from_state": "reviewed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "803de67f-a783-41d3-87d0-9fdd8a45fc5d",
+            "subject": "1afcf50f-2b36-4529-8521-50c372fff062",
+            "from_state": "reviewed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "07d9ab98-36d1-4d2f-80b2-bcbe66c40a37",
+            "subject": "cf2e5850-970f-4acf-825c-2b10bac7e66e",
+            "from_state": "reviewed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "c9107bd3-c746-4bdf-b8d5-a24739989f89",
+            "subject": "67ab7afa-e013-4726-98ae-c78c3a78e956",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "f3212b5d-19e1-47a8-828c-d8eeb1f661ba",
+            "subject": "5dc13259-c0e0-49b8-8710-43dc2cc67d9d",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "bbfe1691-3239-47cb-8a5e-74859b2ecc69",
+            "subject": "90f1b978-fac6-408d-b840-7589e1a6f371",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "309307ee-a579-4b0f-89ab-6f1dc294160a",
+            "subject": "268ad0bf-6f30-48e6-a057-d398199f9626",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "bb86ff2c-cb68-4ed3-af31-318ea378f3d3",
+            "subject": "6a82a167-763f-45ab-b576-225cc3a7bcf5",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "e5b4e9eb-e91c-4ccc-bf75-4aa01ef979d2",
+            "subject": "e15763c1-a546-4fc3-a841-90c9e2317b63",
+            "from_state": "waiting_for_final_price_approval",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "waiting_deposit_release": {
+        "notifications": []
+      },
+      "waiting_for_entry_review": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "b157dd2b-9e32-4e4d-894b-85090e2c54c0",
+            "subject": "f6b39ab0-26e7-4505-a91c-09c45bb94e8d",
+            "from_state": "indicatively_priced",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "f865cbf7-a60a-4086-8093-4a064e72eeb3",
+            "subject": "1a33c27d-2eed-473d-bc29-68637a93d2da",
+            "from_state": "indicatively_priced",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "db47ffa8-a318-46ea-9107-4695cb351fa7",
+            "subject": "eb9efa74-881f-44c4-b6e6-182119a41149",
+            "from_state": "indicatively_priced",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "1f711a8e-f8b6-412b-bf2c-49ab9fe6fa76",
+            "subject": "4f660213-da7c-48f6-bbf9-8ec15afdb3ae",
+            "from_state": "indicatively_priced",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "aec24d50-0203-4136-b1ac-b1410b85e396",
+            "subject": "e4cea0ed-e236-4df5-ac43-135435ac142a",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "f157315e-a38e-414b-9c98-ef729797aba4",
+            "subject": "b044c93d-26f3-4d38-9280-bac11e762f7a",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "15498e22-f653-4aed-aab0-892b7d23ebcd",
+            "subject": "92542ed5-34d4-4bf9-9dab-2a3e38548618",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "f9143af1-fb5d-480c-a8ff-0e0bd5787094",
+            "subject": "238cc96b-f8c6-44c6-bb31-ccb1db444cfa",
+            "from_state": "waiting_for_entry_review",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "description": "f9143af1-fb5d-480c-a8ff-0e0bd5787094",
+            "title": "238cc96b-f8c6-44c6-bb31-ccb1db444cfa",
+            "from_state": "waiting_for_entry_review",
+            "duration": 86400
+          }
+        ]
+      },
+      "waiting_for_vehicle_approval": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "b257e812-2419-4261-9e95-44dfc95dc2a0",
+            "subject": "b07c6c65-f2d1-47c4-853a-b0ba3fc5981b",
+            "from_state": "assigned",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "2c3c3450-0b55-4a88-bfbf-e1c2bd5fa93f",
+            "subject": "7c8f6969-7a52-40f4-950b-4a5c32cf09ef",
+            "from_state": "assigned",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager",
+                "buyer"
+              ]
+            },
+            "body": "5b80d9a5-60f9-4448-b1c7-474ea7d4c842",
+            "subject": "9bf04b6d-d870-4d8f-94db-0be2c7c6d601",
+            "from_state": "assigned",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager",
+                "buyer"
+              ]
+            },
+            "body": "2eaa336a-65ff-4b73-a8e3-8dd5ca51fed9",
+            "subject": "24c231f1-c945-4c42-9864-1e4a22b5ecfe",
+            "from_state": "assigned",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "user_roles": [
+                "manager",
+                "buyer"
+              ]
+            },
+            "description": "2eaa336a-65ff-4b73-a8e3-8dd5ca51fed9",
+            "title": "24c231f1-c945-4c42-9864-1e4a22b5ecfe",
+            "from_state": "assigned",
+            "duration": 14400
+          }
+        ]
+      },
+      "indicatively_priced_not_accepted": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "7efdece3-97e1-48e9-aefa-c2feca954dff",
+            "subject": "d7058b24-e934-4c2b-b00d-0487bd79a989",
+            "from_transition": "closed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "d8904974-0ed3-461d-8e9e-81546ee30795",
+            "subject": "d7058b24-e934-4c2b-b00d-0487bd79a989",
+            "from_transition": "closed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "00d994dc-a7b1-4d15-8ce0-f69238bde5ed",
+            "subject": "6cf09f78-f1e6-4e16-ac67-b8214ec6906d",
+            "from_transition": "disapprove",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "c5435815-9c6c-4369-b743-816578d2bf60",
+            "subject": "9fc2a7bd-f287-4aea-8a15-e11e560335f0",
+            "from_transition": "disapprove",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "dd3dff98-9538-4df3-9c79-ef651fc755ce",
+            "subject": "5def6794-29c2-426b-80da-a151d7c8685b",
+            "from_transition": "closed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "81c616f5-aa5b-47a5-b53c-2848a46a4cf8",
+            "subject": "0cdf2dc4-c68d-4948-80a4-3699e4dde23d",
+            "from_transition": "closed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "f986aa3b-e1f1-4887-8f86-a248fda37d41",
+            "subject": "84338d78-af2d-4333-8a84-5fae3e5cab57",
+            "from_transition": "closed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "8e16e45c-ef6a-4694-a927-80f128cf0d57",
+            "subject": "76cd3eca-aef1-49a0-829e-fdf1264acd94",
+            "from_transition": "closed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "69d98a1a-eb55-411f-ae42-c29a22022558",
+            "subject": "ba66b228-324b-41f6-8aac-711eaf8efa2b",
+            "from_transition": "disapprove",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "81b6881c-a872-44c7-96bb-ae621aa2b2b6",
+            "subject": "fbcb6cd4-8ea7-4133-9a59-28de90e26978",
+            "from_transition": "disapprove",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "4d6025bd-4325-4215-a3bc-37b518a30f78",
+            "subject": "41b30197-d37a-4374-9ca0-e7a78ef27033",
+            "from_transition": "disapprove",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "assistant"
+              ]
+            },
+            "body": "7faf35a5-5695-41bd-9cfc-b4638a596ec3",
+            "subject": "61dda6e0-732f-45ef-ae47-ce0535e9db54",
+            "from_transition": "disapprove",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "waiting_for_final_price_approval": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "a9e20a21-f874-48ac-b22b-06d99125b95c",
+            "subject": "847da665-95e4-4051-8fba-7f27a9d0dee9",
+            "from_state": "reviewed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "cb8e66dc-cef9-48f4-b6b6-237c1314b401",
+            "subject": "1b38fb0d-0311-4620-8e11-8e8859dac204",
+            "from_state": "reviewed",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "fbfad583-9f58-4447-bf16-c7ecf2ce9253",
+            "subject": "d879a004-ece7-41dd-aa12-6e6272376e2a",
+            "from_state": "reviewed",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "f4818640-baee-4654-acae-5216eab1c779",
+            "subject": "30aad5e3-6a6f-4a61-95e6-441fd1b0cd13",
+            "from_state": "reviewed",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "waiting_for_conditions_fulfillment": {
+        "notifications": [
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "0199c0c8-5604-41d2-a367-e54d0a0c857c",
+            "subject": "aa752e9d-db1d-4aea-9f46-d26784a565c0",
+            "from_state": "waiting_for_contract",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "contact": true
+            },
+            "body": "7f1a75bf-9b1d-4dbe-be6d-b0a9c310a915",
+            "subject": "c7cacf42-a244-4ecc-ad08-df0775df4fce",
+            "from_state": "waiting_for_contract",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "515bd927-f1a3-43c1-af12-9fccea33d801",
+            "subject": "33312675-96c4-4da4-ba81-23e1882de1b9",
+            "from_state": "waiting_for_contract",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "779ea169-82ba-4256-a1f3-f9b145f7c67f",
+            "subject": "9f29a091-ffde-4373-b65c-aba5464f1820",
+            "from_state": "waiting_for_contract",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "9b4da130-dc83-4a0e-9718-386d3c78983e",
+            "subject": "b912ad81-2dc0-4258-8827-348ec9472589",
+            "from_state": "waiting_for_contract",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "manager"
+              ]
+            },
+            "body": "334ddca4-66f4-4a37-ba6b-0f0b8893144c",
+            "subject": "9544bad3-73fb-46ef-96d9-43a9a65c968e",
+            "from_state": "waiting_for_contract",
+            "notification_type": "INBOX"
+          }
+        ]
+      },
+      "waiting_for_indicative_price_approval": {
+        "notifications": [
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "0e0bf74b-b766-40ac-be1c-d6482e3b0749",
+            "subject": "26fa1ca5-9f1a-4ef4-a87d-304a9b88cf95",
+            "notification_type": "INBOX"
+          },
+          {
+            "to": {
+              "employee_roles": [
+                "buyer"
+              ]
+            },
+            "body": "772d10f0-b05c-4c05-82ec-ce6ad2ab96c2",
+            "subject": "696745fa-90df-452a-86db-da347a7b723b",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "buyer"
+              ]
+            },
+            "body": "80a86500-d1fc-4794-8314-80b2ecb24c95",
+            "subject": "65839a72-4340-4dd3-b0a0-e4365c313f1f",
+            "notification_type": "EMAIL"
+          },
+          {
+            "to": {
+              "user_roles": [
+                "buyer"
+              ]
+            },
+            "body": "4bb37413-7d62-4f43-9615-08895de53838",
+            "subject": "f8a4fd85-1d52-4773-9a77-b0d91b1d1ceb",
+            "notification_type": "INBOX"
+          }
+        ],
+        "tasks": [
+          {
+            "to": {
+              "user_roles": [
+                "buyer"
+              ]
+            },
+            "description": "4bb37413-7d62-4f43-9615-08895de53838",
+            "title": "f8a4fd85-1d52-4773-9a77-b0d91b1d1ceb",
+            "duration": 28800
+          }
+        ]
+      }
+    }
+  }

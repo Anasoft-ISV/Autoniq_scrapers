@@ -1,0 +1,10 @@
+[
+    {
+        "file": "statemachine_buylead.json",
+        "matching_keyword": "statemachine_buylead"
+    },
+    {
+        "file": "statemachine_buylead_notifications.json",
+        "matching_keyword": "statemachine_buylead_notifications"
+    }
+]
