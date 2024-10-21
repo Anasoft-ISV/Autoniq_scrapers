@@ -37,33 +37,6 @@ services:
       - ./backups:/archive
       # - logs:/backup/logs
       - postgres_backup:/backup/postgres_backup:ro
-    logging:
-      driver: 'fluentd'
-      options:
-        fluentd-address: localhost:${FLUENTD_PORT}
-        tag: docker-volume-backup
-    depends_on:
-      fluentd:
-        condition: service_healthy
-
-  fluentd:
-    build:
-      context: ./infrastructure/fluentd
-      dockerfile: Dockerfile
-    volumes:
-      - ./infrastructure/fluentd/fluent.conf:/fluentd/etc/fluent.conf
-      # labels:
-      # - docker-volume-backup.exec-label=${BACKUP_ENVIRONMENT}
-      # Need to test
-      # - docker-volume-backup.archive-post=/bin/sh -c 'find /fluentd/log -type f -mtime +1 -delete'
-    ports:
-      - '${FLUENTD_PORT}:24224'
-      - '${FLUENTD_PORT}:24224/udp'
-    healthcheck:
-      test: [ "CMD", "curl", "-f", "http://fluentd:24224/api/plugins.json" ]
-      interval: 10s
-      timeout: 5s
-      retries: 3
 
   flyway:
     build:
