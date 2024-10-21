@@ -53,6 +53,17 @@ services:
       - ./infrastructure/flyway/sql:/flyway/sql
       - ./infrastructure/flyway/order.json:/flyway/order.json
 
+  prometheus:
+    image: prom/prometheus
+    volumes:
+      - ./infrastructure/prometheus:/etc/prometheus
+    command:
+      - "--config.file=/etc/prometheus/prometheus.yml"
+      - "--storage.tsdb.path=/prometheus"
+      - "--web.enable-lifecycle"
+    ports:
+      - '9001:9090'
+
   scrapers_api:
     image: ghcr.io/instarea-sk/scrapers-api:latest
     environment:

@@ -1,0 +1,25 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+  - job_name: "scraper-autobazar-eu"
+    dns_sd_configs:
+      - names:
+          - "scraper-autobazar-eu"
+        type: A
+        port: 8000
+  - job_name: "scraper-autoscout24-com"
+    dns_sd_configs:
+      - names:
+          - "scraper-autoscout24-com"
+        type: A
+        port: 8000
+  - job_name: "scraper-mobile-de"
+    dns_sd_configs:
+      - names:
+          - "scraper-mobile-de"
+        type: A
+        port: 8000
