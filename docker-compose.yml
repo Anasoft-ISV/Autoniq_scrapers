@@ -4,8 +4,6 @@ services:
     build:
       context: ./infrastructure/postgres
       dockerfile: Dockerfile
-    volumes:
-      - ./infrastructure/postgres/postgresql.conf:/var/lib/postgresql/data/postgresql.conf
     environment:
       POSTGRES_MULTIPLE_DATABASES: 'scrapers'
       POSTGRES_USER: 'root'
@@ -25,6 +23,7 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - postgres_backup:/backup
+      - ./infrastructure/postgres/postgresql.conf:/var/lib/postgresql/data/postgresql.conf
     ports:
       - '${POSTGRES_PORT}:5432'
 
