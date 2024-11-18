@@ -11,7 +11,7 @@ services:
     labels:
       - docker-volume-backup.exec-label=${BACKUP_ENVIRONMENT}
       # command to create dumps
-      - docker-volume-backup.archive-pre=/bin/sh -c 'mkdir -p /backup && pg_dump -U root scrapers --format=c --file=/backup/scrapers -n scrape -t 'scrape."L0_"*''
+      - docker-volume-backup.archive-pre=/bin/sh -c 'mkdir -p /backup && pg_dump -U root scrapers --format=c --file=/backup/scrapers -n scrape -t 'scrape."L0_"*'
       # command to remove dumps
       - docker-volume-backup.archive-post=/bin/sh -c 'rm -rf /backup/*'
     healthcheck:
