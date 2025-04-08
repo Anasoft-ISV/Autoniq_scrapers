@@ -1,9 +1,10 @@
 services:
   postgres:
     restart: unless-stopped
-    build:
-      context: ./infrastructure/postgres
-      dockerfile: Dockerfile
+    # build:
+    #   context: ./infrastructure/postgres
+    #   dockerfile: Dockerfile
+    image: ghcr.io/instarea-sk/autoniq/postgres:latest
     environment:
       POSTGRES_MULTIPLE_DATABASES: 'scrapers'
       POSTGRES_USER: 'root'
