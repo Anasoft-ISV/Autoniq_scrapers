@@ -107,17 +107,17 @@ services:
       DB_CONNECTION_STRING: "${DB_CONNECTION_STRING_PYTHON}"
       PROMETHEUS_METRICS_PORT: "${PROMETHEUS_METRICS_PORT}"
 
-  scraper-mobile-de:
-    build:
-      context: ./services/python/scraper_mobile_de
-      dockerfile: ./Dockerfile
-    depends_on:
-      - flyway
-    restart: unless-stopped
-    environment:
-      LOG_LEVEL: ${LOG_LEVEL}
-      DB_CONNECTION_STRING: "${DB_CONNECTION_STRING_PYTHON}"
-      PROMETHEUS_METRICS_PORT: "${PROMETHEUS_METRICS_PORT}"
+  # scraper-mobile-de:
+    # build:
+      # context: ./services/python/scraper_mobile_de
+      # dockerfile: ./Dockerfile
+    # depends_on:
+      # - flyway
+    # restart: unless-stopped
+    # environment:
+      # LOG_LEVEL: ${LOG_LEVEL}
+      # DB_CONNECTION_STRING: "${DB_CONNECTION_STRING_PYTHON}"
+      # PROMETHEUS_METRICS_PORT: "${PROMETHEUS_METRICS_PORT}"
 
 volumes:
   postgres_data:
