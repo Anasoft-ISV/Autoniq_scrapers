@@ -107,6 +107,17 @@ services:
       DB_CONNECTION_STRING: "${DB_CONNECTION_STRING_PYTHON}"
       PROMETHEUS_METRICS_PORT: "${PROMETHEUS_METRICS_PORT}"
 
+  backup_manager:
+    restart: unless-stopped
+    image: ghcr.io/instarea-sk/backup-manager:latest
+    environment:
+      - MOVE_INSTEAD_OF_DELETE=${BACKUP_MOVE_INSTEAD_OF_DELETE}
+      - DRY_RUN=false
+      - BACKUP_DIR=/backups
+      - CRON=30 23 * * *
+    volumes:
+      - ${BACKUP_PATH}/:/backups
+
   # scraper-mobile-de:
     # build:
       # context: ./services/python/scraper_mobile_de
