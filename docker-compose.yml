@@ -111,7 +111,7 @@ services:
     restart: unless-stopped
     image: ghcr.io/instarea-sk/backup-manager:latest
     environment:
-      - MOVE_INSTEAD_OF_DELETE=${BACKUP_MOVE_INSTEAD_OF_DELETE}
+      - MOVE_INSTEAD_OF_DELETE=""
       - DRY_RUN=false
       - BACKUP_DIR=/backups
       - CRON=30 23 * * *
