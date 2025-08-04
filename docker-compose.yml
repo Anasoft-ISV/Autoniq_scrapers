@@ -34,10 +34,10 @@ services:
     environment:
       EXEC_LABEL: ${BACKUP_ENVIRONMENT}
       BACKUP_CRON_EXPRESSION: '0 0 * * *'
-      AWS_ENDPOINT: storage.googleapis.com
-      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
-      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
-      AWS_S3_BUCKET_NAME: ${AWS_S3_BUCKET_NAME}
+      # AWS_ENDPOINT: storage.googleapis.com
+      # AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+      # AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+      # AWS_S3_BUCKET_NAME: ${AWS_S3_BUCKET_NAME}
       EXEC_FORWARD_OUTPUT: 'true'
 
     volumes:
